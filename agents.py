@@ -8,7 +8,7 @@ import os
 load_dotenv()
 
 # model steup 
-llm = ChatGoogleGenerativeAI(model = "gemini-3.1-flash-lite", temperature = 0, max_retries=2)
+llm = ChatGoogleGenerativeAI(model = "gemini-3.5-flash-lite", temperature = 0, max_retries=2)
 
 # Creating Agents 
 def build_search_agent():

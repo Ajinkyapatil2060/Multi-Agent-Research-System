@@ -6,7 +6,7 @@ load_dotenv()
 print("1. Initializing Gemini...", flush=True)
 
 llm = ChatGoogleGenerativeAI(
-    model="gemini-3.1-flash-lite",
+    model="gemini-3.5-flash-lite",
     max_retries=0,
     timeout=20
 )
